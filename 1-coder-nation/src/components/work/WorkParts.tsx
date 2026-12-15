@@ -15,8 +15,9 @@ export function projectCount(n: number): string {
 export function WorkHero({ children }: { children: ReactNode }) {
   return (
     <section id="top" data-tone="navy" className="relative isolate overflow-clip bg-canvas pt-[calc(var(--header-h)+3rem)] pb-14 text-ink sm:pb-20">
+      <div aria-hidden="true" className="hero-slant-bg absolute -end-44 -top-20 -z-10 hidden h-[calc(100%+10rem)] w-[42%] lg:block" />
+      <div aria-hidden="true" className="hero-grid-lines absolute inset-0 -z-10" />
       <div aria-hidden="true" className="hero-bg absolute inset-0 -z-10" />
-      <div aria-hidden="true" className="dot-grid absolute inset-0 -z-10 opacity-70" />
       <div className="mx-auto w-full max-w-page px-(--gutter)">{children}</div>
     </section>
   );

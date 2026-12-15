@@ -75,15 +75,66 @@
   top: 1rem;
 }
 
-/* Hero atmosphere: orange glow, dotted grid, film grain */
+/* Hero atmosphere: Kinetic Precision (-12° architectural plane, blueprint hairlines, spark glow) */
 .hero-bg {
   background:
-    radial-gradient(58rem 34rem at 90% -10%, color-mix(in srgb, var(--color-primary-500) 30%, transparent), transparent 62%),
-    radial-gradient(42rem 30rem at -8% 104%, color-mix(in srgb, var(--color-secondary-500) 38%, transparent), transparent 60%);
+    radial-gradient(52rem 30rem at 88% -8%, rgba(255, 117, 31, 0.22), transparent 60%),
+    radial-gradient(40rem 28rem at -6% 104%, rgba(34, 51, 77, 0.45), transparent 62%);
+}
+
+.hero-grid-lines {
+  background-image:
+    linear-gradient(rgba(175, 193, 208, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(175, 193, 208, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.hero-slant-bg {
+  background: #121D2F;
+  transform: skewX(var(--nc-slant-angle));
+  border-inline-start: 2px solid rgba(255, 117, 31, 0.45);
+}
+
+.spark-rule {
+  width: 4rem;
+  height: 5px;
+  background: var(--color-primary-500);
+  transform: skewX(var(--nc-slant-angle));
+}
+
+.spark-slash {
+  display: inline-block;
+  width: 1.75rem;
+  height: 3px;
+  background: var(--color-primary-500);
+  transform: skewX(var(--nc-slant-angle));
+}
+
+/* Precision engineering corner marks for dark showcases */
+.corner-marks::before,
+.corner-marks::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  z-index: 4;
+  pointer-events: none;
+}
+.corner-marks::before {
+  top: 10px;
+  right: 10px;
+  border-top: 2px solid var(--color-primary-500);
+  border-right: 2px solid var(--color-primary-500);
+}
+.corner-marks::after {
+  bottom: 10px;
+  left: 10px;
+  border-bottom: 2px solid var(--color-primary-500);
+  border-left: 2px solid var(--color-primary-500);
 }
 
 .dot-grid {
-  background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, #fff 22%, transparent) 1px, transparent 0);
+  background-image: radial-gradient(circle at 1px 1px, rgba(175, 193, 208, 0.16) 1px, transparent 0);
   background-size: 28px 28px;
   mask-image: radial-gradient(ellipse 85% 75% at 50% 38%, #000 25%, transparent 78%);
 }

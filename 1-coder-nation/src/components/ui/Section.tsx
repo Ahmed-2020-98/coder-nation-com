@@ -47,7 +47,7 @@ export function SectionHeader({ id, index, eyebrow, title, description, classNam
           {"// "}
           {index}
         </span>
-        <span aria-hidden="true" className="h-px w-8 bg-accent/60" />
+        <span aria-hidden="true" className="spark-slash" />
         <span>{eyebrow}</span>
       </p>
       <h2 id={id} className="mt-4 text-[clamp(1.75rem,3.6vw,2.75rem)] leading-[1.4] font-bold text-ink">

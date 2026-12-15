@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 // Keep in sync with --color-secondary-900 in src/styles/tokens.css
 export const viewport: Viewport = {
-  themeColor: "#0B1B3A",
+  themeColor: "#0B1320",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

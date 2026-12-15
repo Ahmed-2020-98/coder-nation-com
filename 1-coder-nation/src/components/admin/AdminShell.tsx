@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { FilePen, LayoutDashboard, LogOut, Settings, Users } from "lucide-react";
 import { logoutAction } from "@/app/(admin)/admin/actions";
+import { Logo } from "@/components/Logo";
 import { cn } from "@/lib/cn";
 
 const NAV = [
@@ -24,15 +25,8 @@ export function AdminShell({ email, newLeads, children }: { email: string; newLe
     <div className="min-h-svh lg:grid lg:grid-cols-[16rem_minmax(0,1fr)]">
       <aside data-tone="navy" className="glow-corner bg-canvas text-ink lg:sticky lg:top-0 lg:flex lg:h-svh lg:flex-col">
         <div className="flex items-center justify-between gap-3 px-4 py-3 lg:block lg:px-5 lg:pt-6 lg:pb-5">
-          <Link href="/admin" className="inline-flex items-center gap-2.5 rounded-lg" aria-label="Coder Nation: لوحة التحكم">
-            <span dir="ltr" className="inline-flex items-center gap-2.5">
-              <span aria-hidden="true" className="grid size-9 place-items-center rounded-lg bg-primary-500 font-mono text-[0.8rem] font-bold text-on-primary">
-                {"</>"}
-              </span>
-              <span className="font-heading text-[1.05rem] leading-none font-bold">
-                Coder<span className="text-accent">Nation</span>
-              </span>
-            </span>
+          <Link href="/admin" className="inline-flex items-center rounded-lg" aria-label="ناشن كودر: لوحة التحكم">
+            <Logo variant="compact" className="[&_img]:h-9" />
           </Link>
           <p className="hidden text-xs font-semibold text-ink-muted lg:mt-6 lg:block">لوحة التحكم</p>
         </div>

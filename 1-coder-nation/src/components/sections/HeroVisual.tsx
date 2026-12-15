@@ -44,7 +44,7 @@ export function HeroVisual() {
 
       {/* Editor window */}
       <figure
-        className="pop-in overflow-hidden rounded-xl bg-secondary-950/90 shadow-window backdrop-blur"
+        className="pop-in corner-marks relative overflow-hidden rounded-xl border border-line bg-canvas-alt/95 shadow-window backdrop-blur"
         style={vars({ "--d": "250ms" })}
       >
         <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3">

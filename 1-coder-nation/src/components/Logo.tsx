@@ -1,20 +1,37 @@
-import { content } from "@/content";
 import { cn } from "@/lib/cn";
 
-/** Temporary text logo: a "</>" tile + the brand name. Swap this file when the real logo arrives. */
-export function Logo({ className }: { className?: string }) {
+type LogoVariant = "compact" | "primary";
+type LogoTone = "dark" | "light";
+
+const LOGO_ASSETS: Record<LogoVariant, { width: number; height: number; defaultHeight: string }> = {
+  compact: { width: 1060, height: 712, defaultHeight: "h-10" },
+  primary: { width: 1142, height: 712, defaultHeight: "h-14" },
+};
+
+/** Official Nation Coder (ناشن كودر — برمجة وتصميم) brand logo lockup. */
+export function Logo({
+  variant = "compact",
+  tone = "dark",
+  className,
+}: {
+  variant?: LogoVariant;
+  tone?: LogoTone;
+  className?: string;
+}) {
+  const { width, height, defaultHeight } = LOGO_ASSETS[variant];
+  const src = `/brand/logo-${variant}-${tone}-bg.png`;
+
   return (
-    <span dir="ltr" className={cn("inline-flex items-center gap-2.5", className)}>
-      <span
-        aria-hidden="true"
-        className="grid size-9 place-items-center rounded-lg bg-primary-500 font-mono text-[0.8rem] font-bold text-on-primary"
-      >
-        {"</>"}
-      </span>
-      <span className="font-heading text-[1.15rem] leading-none font-bold text-ink">
-        {content.brand.first}
-        <span className="text-accent">{content.brand.second}</span>
-      </span>
+    <span className={cn("inline-flex shrink-0 items-center", className)}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={src}
+        alt="ناشن كودر — برمجة وتصميم"
+        width={width}
+        height={height}
+        decoding="async"
+        className={cn(defaultHeight, "w-auto object-contain select-none")}
+      />
     </span>
   );
 }

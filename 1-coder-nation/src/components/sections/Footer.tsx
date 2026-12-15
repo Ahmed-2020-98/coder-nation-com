@@ -23,7 +23,7 @@ export async function Footer({ footer }: { footer: SiteContent["footer"] }) {
       <div className="mx-auto w-full max-w-page px-(--gutter) pt-16 pb-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div>
-            <Logo />
+            <Logo variant="primary" />
             <p className="mt-5 max-w-sm text-ink-muted">{footer.description}</p>
           </div>
 

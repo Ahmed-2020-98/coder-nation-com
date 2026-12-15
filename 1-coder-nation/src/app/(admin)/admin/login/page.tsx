@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { Card } from "@/components/admin/ui/Card";
+import { Logo } from "@/components/Logo";
 import { getAdmin } from "@/server/session";
 import { LoginForm } from "./LoginForm";
 
@@ -20,9 +21,9 @@ export default function LoginPage() {
         <AlreadySignedIn />
       </Suspense>
       <div className="w-full max-w-sm">
-        <p dir="ltr" className="mb-6 text-center font-heading text-xl font-bold">
-          Coder<span className="text-accent">Nation</span>
-        </p>
+        <div className="mb-6 flex justify-center">
+          <Logo variant="primary" />
+        </div>
         <Card data-tone="light" className="p-6 text-ink sm:p-8">
           <h1 className="text-xl font-bold">تسجيل الدخول</h1>
           <p className="mt-1 mb-6 text-sm text-ink-muted">لوحة تحكم الموقع، للفريق فقط.</p>

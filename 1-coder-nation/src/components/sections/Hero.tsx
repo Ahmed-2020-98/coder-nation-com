@@ -16,44 +16,33 @@ export function Hero({ hero, showSecondary }: { hero: SiteContent["hero"]; showS
       aria-labelledby="hero-title"
       className="relative isolate overflow-clip bg-canvas pt-[calc(var(--header-h)+clamp(2.5rem,6vw,5rem))] pb-[clamp(4.5rem,9vw,8rem)] text-ink"
     >
+      <div aria-hidden="true" className="hero-slant-bg absolute -end-36 -top-20 -z-10 hidden h-[calc(100%+10rem)] w-[52%] lg:block" />
+      <div aria-hidden="true" className="hero-grid-lines absolute inset-0 -z-10" />
       <div aria-hidden="true" className="hero-bg absolute inset-0 -z-10" />
-      <div aria-hidden="true" className="dot-grid absolute inset-0 -z-10" />
       <div aria-hidden="true" className="grain absolute inset-0 -z-10" />
 
       <div className="mx-auto grid w-full max-w-page items-center gap-16 px-(--gutter) lg:grid-cols-[minmax(0,1.02fr)_minmax(0,1fr)] lg:gap-10">
         <div>
-          <p
-            className="rise inline-flex items-center gap-2.5 rounded-full border border-line bg-white/5 px-4 py-1.5 text-sm text-ink-muted"
-            style={delay(0)}
-          >
-            <span className="pulse-dot" aria-hidden="true" />
-            {hero.badge}
-          </p>
+          <div className="rise flex flex-wrap items-center gap-4" style={delay(0)}>
+            <span aria-hidden="true" className="spark-rule" />
+            <p className="inline-flex items-center gap-2.5 rounded-md border border-line bg-surface/80 px-3.5 py-1.5 text-sm text-ink-muted">
+              <span className="pulse-dot" aria-hidden="true" />
+              {hero.badge}
+            </p>
+          </div>
 
           <h1
             id="hero-title"
-            className="rise mt-6 text-[clamp(2.15rem,4.9vw,3.9rem)] leading-[1.3] font-extrabold"
+            className="rise mt-6 text-[clamp(2.15rem,4.9vw,3.9rem)] leading-[1.26] font-bold"
             style={delay(120)}
           >
             {hero.titleLead}{" "}
             <span className="relative inline-block text-primary-500">
               {hero.titleHighlight}
-              <svg
+              <span
                 aria-hidden="true"
-                viewBox="0 0 220 14"
-                preserveAspectRatio="none"
-                className="absolute inset-x-0 -bottom-2.5 h-3 w-full text-primary-500"
-                fill="none"
-              >
-                <path
-                  d="M3 9c40-8 80-8 110-3s70 4 104-2"
-                  pathLength={1}
-                  stroke="currentColor"
-                  strokeWidth="4"
-                  strokeLinecap="round"
-                  className="draw"
-                />
-              </svg>
+                className="absolute inset-x-0 -bottom-2 block h-1.5 -skew-x-12 bg-primary-500/85"
+              />
             </span>
           </h1>
 

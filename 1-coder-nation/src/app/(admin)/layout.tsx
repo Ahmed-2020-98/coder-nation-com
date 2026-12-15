@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false, nocache: true },
 };
 
-export const viewport: Viewport = { themeColor: "#0B1B3A" };
+export const viewport: Viewport = { themeColor: "#0B1320" };
 
 export default function AdminRootLayout({ children }: { children: ReactNode }) {
   return (

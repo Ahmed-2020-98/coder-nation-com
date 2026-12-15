@@ -43,7 +43,7 @@ export default async function WorkIndexPage() {
           <div className="rise mt-10 max-w-3xl" style={{ "--d": "80ms" } as CSSProperties}>
             <p className="flex flex-wrap items-center gap-3">
               <CodeLabel>{work.eyebrow}</CodeLabel>
-              <span aria-hidden="true" className="h-px w-8 bg-accent/60" />
+              <span aria-hidden="true" className="spark-slash" />
               <span className="text-sm text-ink-muted">{projectCount(items.length)}</span>
             </p>
             <h1 className="mt-4 text-[clamp(2rem,4.6vw,3.5rem)] leading-[1.3] font-bold">{work.title}</h1>
